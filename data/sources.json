@@ -1,0 +1,132 @@
+{
+  "owner-office": {
+    "lot": {
+      "lot": "pea-46",
+      "buyer": "highland-coop",
+      "kind": "豌豆",
+      "stock_kg": {
+        "river": 60,
+        "ridge": 40
+      }
+    },
+    "grant": {
+      "grant": "freight-9",
+      "lot": "pea-46",
+      "receiver": "long-road",
+      "warehouses": [
+        "river",
+        "ridge"
+      ],
+      "maximum_kg": 80,
+      "from": 60,
+      "until": 160
+    },
+    "handover": {
+      "lot": "pea-46",
+      "grant": "freight-9",
+      "next_receiver": "north-van",
+      "issued": 100,
+      "accepts_partial": true
+    }
+  },
+  "carrier-long": {
+    "river-driver": {
+      "subject": "ding-2",
+      "carrier": "long-road",
+      "run": "run-31",
+      "vehicle": "van-blue",
+      "warehouse": "river",
+      "first_event": 65,
+      "until": 150
+    },
+    "ridge-driver": {
+      "subject": "meng-5",
+      "carrier": "long-road",
+      "run": "run-32",
+      "warehouse": "ridge",
+      "first_event": 80,
+      "until": 150
+    }
+  },
+  "carrier-north": {
+    "ridge-driver": {
+      "subject": "ding-2",
+      "carrier": "north-van",
+      "run": "run-43",
+      "vehicle": "van-blue",
+      "warehouse": "ridge",
+      "first_event": 100,
+      "until": 165
+    }
+  },
+  "river-gate": {
+    "releases": {
+      "gate_request": "g18",
+      "warehouse": "river",
+      "lot": "pea-46",
+      "carrier": "long-road",
+      "driver": "ding-2",
+      "vehicle": "van-blue",
+      "custody_epoch": 14,
+      "kg": 30,
+      "local_release_ref": "gate-40",
+      "grant": "freight-9",
+      "accepted_at": 96,
+      "scale": "scale-b"
+    },
+    "receipt": {
+      "gate_request": "g18",
+      "warehouse": "river",
+      "lot": "pea-46",
+      "carrier": "long-road",
+      "driver": "ding-2",
+      "vehicle": "van-blue",
+      "custody_epoch": 14,
+      "kg": 30,
+      "local_release_ref": "gate-40",
+      "grant": "freight-9",
+      "receipt": "scale-ab12",
+      "complete_at": 99,
+      "received_at": 121
+    }
+  },
+  "freight-registry": {
+    "old-custody": {
+      "vehicle": "van-blue",
+      "credential": "truck-key-14",
+      "carrier": "long-road",
+      "custody_epoch": 14,
+      "until": 100
+    },
+    "new-custody": {
+      "vehicle": "van-blue",
+      "credential": "truck-key-15",
+      "carrier": "north-van",
+      "custody_epoch": 15,
+      "from": 102
+    }
+  },
+  "ridge-gate": {
+    "presence": {
+      "subject": "ding-2",
+      "vehicle": "van-blue",
+      "proof": "truck-key-15",
+      "custody_epoch": 15,
+      "run": "run-43",
+      "at": 106
+    },
+    "inventory": {
+      "lot": "pea-46",
+      "warehouse": "ridge",
+      "held_at": 100,
+      "kg": 40
+    },
+    "not-released": {
+      "run": "run-32",
+      "lot": "pea-46",
+      "cutoff": 100,
+      "checked_at": 104,
+      "released": false
+    }
+  }
+}

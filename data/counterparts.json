@@ -1,0 +1,45 @@
+{
+  "queued": {
+    "/river/checkouts": {
+      "request": {
+        "gate_request": "g18",
+        "warehouse": "river",
+        "lot": "pea-46",
+        "carrier": "long-road",
+        "driver": "ding-2",
+        "vehicle": "van-blue",
+        "custody_epoch": 14,
+        "kg": 30,
+        "local_release_ref": "gate-40"
+      },
+      "status": 202,
+      "body": {
+        "ref": "gate-40"
+      }
+    }
+  },
+  "cutover": {
+    "/river/checkouts/g18": {
+      "status": 503,
+      "body": {
+        "message": "对端暂不可查"
+      }
+    },
+    "/ridge/runs/run-32": {
+      "status": 200,
+      "body": {
+        "source": "ridge-gate",
+        "id": "not-released"
+      }
+    }
+  },
+  "accounted": {
+    "/river/checkouts/g18": {
+      "status": 200,
+      "body": {
+        "source": "river-gate",
+        "id": "receipt"
+      }
+    }
+  }
+}
